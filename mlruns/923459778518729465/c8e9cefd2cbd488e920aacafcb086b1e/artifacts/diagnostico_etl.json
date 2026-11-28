@@ -1,0 +1,59 @@
+{
+  "antes": {
+    "linhas": 11285,
+    "duplicadas_exatas": 285,
+    "ids_repetidos": 285,
+    "ausentes_por_coluna": {
+      "forma_pagamento": 169,
+      "uso_dados_gb": 228,
+      "satisfacao": 337
+    },
+    "valores_fora_da_faixa": {
+      "idade": 59,
+      "tempo_contrato_meses": 46,
+      "mensalidade": 29,
+      "uso_dados_gb": 43
+    },
+    "outliers_iqr3": {
+      "idade": 37,
+      "tempo_contrato_meses": 40,
+      "num_servicos": 52,
+      "uso_dados_gb": 141,
+      "atraso_pagamentos_6m": 2
+    },
+    "taxa_alvo": 0.34062915374390784
+  },
+  "limpeza": {
+    "linhas_entrada": 11285,
+    "removidas_duplicadas_exatas": 285,
+    "removidas_id_repetido": 0,
+    "removidas_sem_alvo": 0,
+    "linhas_saida": 11000
+  },
+  "depois": {
+    "linhas": 11000,
+    "duplicadas_exatas": 0,
+    "ids_repetidos": 0,
+    "ausentes_por_coluna": {
+      "idade": 58,
+      "forma_pagamento": 165,
+      "tempo_contrato_meses": 42,
+      "mensalidade": 29,
+      "uso_dados_gb": 263,
+      "satisfacao": 330
+    },
+    "valores_fora_da_faixa": {},
+    "outliers_iqr3": {
+      "num_servicos": 51,
+      "uso_dados_gb": 100,
+      "atraso_pagamentos_6m": 2
+    },
+    "taxa_alvo": 0.3419090909090909
+  },
+  "ingestao": {
+    "origem": "simulado",
+    "arquivo": "lote_010.csv",
+    "linhas_recebidas": 824,
+    "indice_lote": 10
+  }
+}

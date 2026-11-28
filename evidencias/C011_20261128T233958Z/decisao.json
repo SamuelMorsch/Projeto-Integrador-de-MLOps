@@ -1,0 +1,89 @@
+{
+  "cycle_id": "C011_20261128T233958Z",
+  "data_version": "v011_11cc438c1b",
+  "gatilho": "schedule",
+  "github_run_id": "46202621157",
+  "github_run_url": "https://github.com/SamuelMorsch/Projeto-Integrador-de-MLOps/actions/runs/46202621157",
+  "features_eleitas": [
+    "num__chamados_suporte_3m",
+    "cat__tipo_contrato_mensal",
+    "num__mensalidade",
+    "cat__tipo_contrato_bianual",
+    "num__chamados_por_ano",
+    "num__gasto_por_servico",
+    "num__tempo_contrato_meses",
+    "cat__plano_premium",
+    "num__uso_por_servico",
+    "num__uso_dados_gb"
+  ],
+  "eleicao_vencedor": {
+    "vencedor": "modelo_B",
+    "motivo": "maior média de CV",
+    "cv_A": 0.7242974438302497,
+    "cv_B": 0.7272096910933696,
+    "metrica": "f1_macro"
+  },
+  "cv": {
+    "modelo_A": {
+      "f1_macro": 0.7242974438302497,
+      "accuracy": 0.7400356919215426,
+      "precision_macro": 0.7204796658282566,
+      "recall_macro": 0.7405982932877198,
+      "roc_auc": 0.8227190539092508
+    },
+    "modelo_B": {
+      "f1_macro": 0.7272096910933696,
+      "accuracy": 0.7461842185439822,
+      "precision_macro": 0.7224929331894221,
+      "recall_macro": 0.7383759314809343,
+      "roc_auc": 0.8206933827634094
+    }
+  },
+  "metricas_teste_vencedor": {
+    "f1_macro": 0.7311022483477785,
+    "accuracy": 0.7461677186654644,
+    "precision_macro": 0.727504922202615,
+    "recall_macro": 0.7381625073327256,
+    "roc_auc": 0.8216477959417341
+  },
+  "metricas_teste_vigente_anterior": {
+    "f1_macro": 0.7376954360061123,
+    "accuracy": 0.7479711451758341,
+    "precision_macro": 0.7349710256547544,
+    "recall_macro": 0.7520125239417905,
+    "roc_auc": 0.8317554721568462
+  },
+  "decisao": {
+    "piso_metrica_cv": 0.6,
+    "limiar_melhoria": 0.005,
+    "cv_vencedor": 0.7272096910933696,
+    "teste_vencedor": 0.7311022483477785,
+    "teste_vigente": 0.7376954360061123,
+    "delta_teste": -0.006593187658333832,
+    "decisao": "mantido",
+    "motivo": "melhora de -0.0066 < limiar 0.005; vigente preservado"
+  },
+  "modelo_vigente_apos_ciclo": "C007_20261127T121405Z_random_forest",
+  "run_ids": {
+    "etl": "c8e9cefd2cbd488e920aacafcb086b1e",
+    "votacao": "a5286adc42fa474093a79d5ad79eeea6",
+    "modelo_A": "5917b0e4f07546c0b6d5078618d33ba1",
+    "modelo_B": "aadcb641a6244332990873a3809ecd40"
+  },
+  "drift": {
+    "avaliado": true,
+    "n_ref": 10200,
+    "n_novo": 800,
+    "max_psi": 0.2923970742282761,
+    "atributo_max_psi": "chamados_suporte_3m",
+    "n_features_alerta": 2,
+    "n_features_atencao": 3,
+    "taxa_alvo_ref": 0.3264705882352941,
+    "taxa_alvo_novo": 0.53875,
+    "alerta": true,
+    "features_em_alerta": [
+      "chamados_suporte_3m",
+      "mensalidade"
+    ]
+  }
+}

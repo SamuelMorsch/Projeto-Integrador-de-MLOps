@@ -1,0 +1,16 @@
+{
+  "avaliado": true,
+  "n_ref": 10200,
+  "n_novo": 800,
+  "max_psi": 0.2923970742282761,
+  "atributo_max_psi": "chamados_suporte_3m",
+  "n_features_alerta": 2,
+  "n_features_atencao": 3,
+  "taxa_alvo_ref": 0.3264705882352941,
+  "taxa_alvo_novo": 0.53875,
+  "alerta": true,
+  "features_em_alerta": [
+    "chamados_suporte_3m",
+    "mensalidade"
+  ]
+}
