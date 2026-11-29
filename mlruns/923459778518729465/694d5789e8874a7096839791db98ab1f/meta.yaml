@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Projeto-Integrador-de-MLOps/Projeto-Integrador-de-MLOps/mlruns/923459778518729465/694d5789e8874a7096839791db98ab1f/artifacts
+end_time: 1795974532052
+entry_point_name: ''
+experiment_id: '923459778518729465'
+lifecycle_stage: active
+run_id: 694d5789e8874a7096839791db98ab1f
+run_name: C013_20261129T174816Z__selecao_promocao
+run_uuid: 694d5789e8874a7096839791db98ab1f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795974532043
+status: 3
+tags: []
+user_id: runner
