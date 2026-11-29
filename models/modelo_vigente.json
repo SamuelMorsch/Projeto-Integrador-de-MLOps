@@ -27,12 +27,12 @@
   "motivo": "melhora de 0.0160 >= limiar 0.005",
   "modelo_anterior": "C004_20261126T033330Z_random_forest",
   "ultima_avaliacao": {
-    "cycle_id": "C011_20261128T233958Z",
-    "data_version": "v011_11cc438c1b",
+    "cycle_id": "C012_20261129T072347Z",
+    "data_version": "v012_80b830606a",
     "decisao": "mantido",
-    "motivo": "melhora de -0.0066 < limiar 0.005; vigente preservado",
-    "teste_candidato": 0.7311022483477785,
-    "teste_vigente": 0.7376954360061123,
-    "delta_teste": -0.006593187658333832
+    "motivo": "melhora de -0.0038 < limiar 0.005; vigente preservado",
+    "teste_candidato": 0.7390905752244632,
+    "teste_vigente": 0.7428969767568886,
+    "delta_teste": -0.0038064015324253964
   }
 }

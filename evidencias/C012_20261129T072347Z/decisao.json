@@ -1,0 +1,89 @@
+{
+  "cycle_id": "C012_20261129T072347Z",
+  "data_version": "v012_80b830606a",
+  "gatilho": "schedule",
+  "github_run_id": "46237735506",
+  "github_run_url": "https://github.com/SamuelMorsch/Projeto-Integrador-de-MLOps/actions/runs/46237735506",
+  "features_eleitas": [
+    "num__chamados_suporte_3m",
+    "cat__tipo_contrato_mensal",
+    "num__mensalidade",
+    "num__tempo_contrato_meses",
+    "num__chamados_por_ano",
+    "num__gasto_por_servico",
+    "cat__tipo_contrato_bianual",
+    "num__satisfacao",
+    "cat__plano_premium",
+    "num__uso_dados_gb"
+  ],
+  "eleicao_vencedor": {
+    "vencedor": "modelo_A",
+    "motivo": "empate técnico (|diferença| < 0.002); vence o modelo mais simples",
+    "cv_A": 0.7272933478755046,
+    "cv_B": 0.7274808662709222,
+    "metrica": "f1_macro"
+  },
+  "cv": {
+    "modelo_A": {
+      "f1_macro": 0.7272933478755046,
+      "accuracy": 0.739986443953196,
+      "precision_macro": 0.7241851079680226,
+      "recall_macro": 0.7404849003409854,
+      "roc_auc": 0.8250003042578665
+    },
+    "modelo_B": {
+      "f1_macro": 0.7274808662709222,
+      "accuracy": 0.7432802472821594,
+      "precision_macro": 0.7238208106481162,
+      "recall_macro": 0.7361327548423217,
+      "roc_auc": 0.8203293840788757
+    }
+  },
+  "metricas_teste_vencedor": {
+    "f1_macro": 0.7390905752244632,
+    "accuracy": 0.7484303055671829,
+    "precision_macro": 0.7362777599543721,
+    "recall_macro": 0.7475244936583121,
+    "roc_auc": 0.8325573336081821
+  },
+  "metricas_teste_vigente_anterior": {
+    "f1_macro": 0.7428969767568886,
+    "accuracy": 0.7501046462955211,
+    "precision_macro": 0.7411614003917752,
+    "recall_macro": 0.7550664043653159,
+    "roc_auc": 0.8371513416056847
+  },
+  "decisao": {
+    "piso_metrica_cv": 0.6,
+    "limiar_melhoria": 0.005,
+    "cv_vencedor": 0.7272933478755046,
+    "teste_vencedor": 0.7390905752244632,
+    "teste_vigente": 0.7428969767568886,
+    "delta_teste": -0.0038064015324253964,
+    "decisao": "mantido",
+    "motivo": "melhora de -0.0038 < limiar 0.005; vigente preservado"
+  },
+  "modelo_vigente_apos_ciclo": "C007_20261127T121405Z_random_forest",
+  "run_ids": {
+    "etl": "8c8e8d37a7ed474b9266f53c1a85b13b",
+    "votacao": "21937a1981f14e4ea351ef75e3ff80b6",
+    "modelo_A": "d76b236ed71e44feb8680e6d4ca07271",
+    "modelo_B": "567ce7ccaf4f4779a70a3cbbdd1a3fd7"
+  },
+  "drift": {
+    "avaliado": true,
+    "n_ref": 11000,
+    "n_novo": 800,
+    "max_psi": 0.3144904236589112,
+    "atributo_max_psi": "mensalidade",
+    "n_features_alerta": 2,
+    "n_features_atencao": 3,
+    "taxa_alvo_ref": 0.3419090909090909,
+    "taxa_alvo_novo": 0.57625,
+    "alerta": true,
+    "features_em_alerta": [
+      "mensalidade",
+      "chamados_suporte_3m"
+    ]
+  }
+}
