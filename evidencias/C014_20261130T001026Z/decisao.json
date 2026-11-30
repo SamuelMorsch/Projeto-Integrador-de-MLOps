@@ -1,0 +1,81 @@
+{
+  "cycle_id": "C014_20261130T001026Z",
+  "data_version": "v013_6b5c5beccf",
+  "gatilho": "schedule",
+  "github_run_id": "46327181003",
+  "github_run_url": "https://github.com/SamuelMorsch/Projeto-Integrador-de-MLOps/actions/runs/46327181003",
+  "features_eleitas": [
+    "num__chamados_suporte_3m",
+    "num__mensalidade",
+    "cat__tipo_contrato_mensal",
+    "num__tempo_contrato_meses",
+    "cat__tipo_contrato_bianual",
+    "num__chamados_por_ano",
+    "num__gasto_por_servico",
+    "cat__plano_premium",
+    "num__uso_por_servico"
+  ],
+  "eleicao_vencedor": {
+    "vencedor": "modelo_B",
+    "motivo": "maior média de CV",
+    "cv_A": 0.7318604313352948,
+    "cv_B": 0.7345181061493792,
+    "metrica": "f1_macro"
+  },
+  "cv": {
+    "modelo_A": {
+      "f1_macro": 0.7318604313352948,
+      "accuracy": 0.7425738231245477,
+      "precision_macro": 0.7289152839152306,
+      "recall_macro": 0.7415477463945277,
+      "roc_auc": 0.8266482210435406
+    },
+    "modelo_B": {
+      "f1_macro": 0.7345181061493792,
+      "accuracy": 0.747656929560099,
+      "precision_macro": 0.7314610993495025,
+      "recall_macro": 0.7406366296083481,
+      "roc_auc": 0.8248988338535919
+    }
+  },
+  "metricas_teste_vencedor": {
+    "f1_macro": 0.7469880955745432,
+    "accuracy": 0.7552611067809821,
+    "precision_macro": 0.7447856638979413,
+    "recall_macro": 0.7510054353363083,
+    "roc_auc": 0.8311925647451963
+  },
+  "metricas_teste_vigente_anterior": {
+    "f1_macro": 0.7451171639292418,
+    "accuracy": 0.7498051441932969,
+    "precision_macro": 0.7444988907579415,
+    "recall_macro": 0.7554429773621045,
+    "roc_auc": 0.840429325345885
+  },
+  "decisao": {
+    "piso_metrica_cv": 0.6,
+    "limiar_melhoria": 0.005,
+    "cv_vencedor": 0.7345181061493792,
+    "teste_vencedor": 0.7469880955745432,
+    "teste_vigente": 0.7451171639292418,
+    "delta_teste": 0.001870931645301388,
+    "decisao": "mantido",
+    "motivo": "melhora de 0.0019 < limiar 0.005; vigente preservado"
+  },
+  "modelo_vigente_apos_ciclo": "C007_20261127T121405Z_random_forest",
+  "run_ids": {
+    "etl": "43c2ccb4020842a2a5616c743bb54f5f",
+    "votacao": "08888c4dd3d246de881884b5d5f387cc",
+    "modelo_A": "5c880d295e95412399661e0c388233b7",
+    "modelo_B": "c3d5a20860ee477ea4234328c2a282c2"
+  },
+  "drift": {
+    "avaliado": false,
+    "motivo": "sem dados novos neste ciclo",
+    "max_psi": 0.0,
+    "n_features_alerta": 0,
+    "n_features_atencao": 0,
+    "alerta": false,
+    "features_em_alerta": []
+  }
+}
