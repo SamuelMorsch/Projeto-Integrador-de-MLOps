@@ -27,7 +27,7 @@
   "motivo": "melhora de 0.0160 >= limiar 0.005",
   "modelo_anterior": "C004_20261126T033330Z_random_forest",
   "ultima_avaliacao": {
-    "cycle_id": "C016_20261130T223100Z",
+    "cycle_id": "C017_20261201T160149Z",
     "data_version": "v013_6b5c5beccf",
     "decisao": "mantido",
     "motivo": "melhora de 0.0019 < limiar 0.005; vigente preservado",
