@@ -1,0 +1,85 @@
+{
+  "cycle_id": "C018_20261202T150712Z",
+  "data_version": "v013_6b5c5beccf",
+  "folds": [
+    {
+      "fold": 0,
+      "eleitas": [
+        "num__chamados_suporte_3m",
+        "num__mensalidade",
+        "cat__tipo_contrato_mensal",
+        "cat__tipo_contrato_bianual",
+        "num__chamados_por_ano",
+        "num__tempo_contrato_meses",
+        "num__gasto_por_servico",
+        "cat__plano_premium",
+        "num__uso_por_servico",
+        "num__uso_dados_gb"
+      ],
+      "n_colunas": 36
+    },
+    {
+      "fold": 1,
+      "eleitas": [
+        "num__chamados_suporte_3m",
+        "cat__tipo_contrato_mensal",
+        "num__mensalidade",
+        "num__tempo_contrato_meses",
+        "num__chamados_por_ano",
+        "num__gasto_por_servico",
+        "cat__tipo_contrato_bianual",
+        "num__satisfacao",
+        "cat__plano_premium",
+        "num__uso_dados_gb"
+      ],
+      "n_colunas": 36
+    },
+    {
+      "fold": 2,
+      "eleitas": [
+        "num__chamados_suporte_3m",
+        "num__mensalidade",
+        "cat__tipo_contrato_mensal",
+        "num__tempo_contrato_meses",
+        "cat__tipo_contrato_bianual",
+        "num__chamados_por_ano",
+        "num__gasto_por_servico",
+        "cat__plano_premium",
+        "num__uso_por_servico"
+      ],
+      "n_colunas": 36
+    },
+    {
+      "fold": 3,
+      "eleitas": [
+        "num__chamados_suporte_3m",
+        "num__mensalidade",
+        "cat__tipo_contrato_mensal",
+        "num__tempo_contrato_meses",
+        "cat__tipo_contrato_bianual",
+        "num__chamados_por_ano",
+        "num__gasto_por_servico",
+        "num__atraso_pagamentos_6m",
+        "cat__plano_premium"
+      ],
+      "n_colunas": 36
+    },
+    {
+      "fold": 4,
+      "eleitas": [
+        "num__chamados_suporte_3m",
+        "num__mensalidade",
+        "cat__tipo_contrato_mensal",
+        "num__chamados_por_ano",
+        "num__tempo_contrato_meses",
+        "num__gasto_por_servico",
+        "cat__tipo_contrato_bianual",
+        "num__satisfacao",
+        "cat__plano_premium",
+        "num__uso_por_servico",
+        "num__uso_dados_gb"
+      ],
+      "n_colunas": 36
+    }
+  ]
+}
