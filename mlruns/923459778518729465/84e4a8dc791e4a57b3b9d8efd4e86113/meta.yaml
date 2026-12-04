@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Projeto-Integrador-de-MLOps/Projeto-Integrador-de-MLOps/mlruns/923459778518729465/84e4a8dc791e4a57b3b9d8efd4e86113/artifacts
+end_time: 1796377280396
+entry_point_name: ''
+experiment_id: '923459778518729465'
+lifecycle_stage: active
+run_id: 84e4a8dc791e4a57b3b9d8efd4e86113
+run_name: C020_20261204T094036Z__previsoes_vigente
+run_uuid: 84e4a8dc791e4a57b3b9d8efd4e86113
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796377280388
+status: 3
+tags: []
+user_id: runner
