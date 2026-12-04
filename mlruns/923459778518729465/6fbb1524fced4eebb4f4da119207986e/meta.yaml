@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Projeto-Integrador-de-MLOps/Projeto-Integrador-de-MLOps/mlruns/923459778518729465/6fbb1524fced4eebb4f4da119207986e/artifacts
+end_time: 1796417299412
+entry_point_name: ''
+experiment_id: '923459778518729465'
+lifecycle_stage: active
+run_id: 6fbb1524fced4eebb4f4da119207986e
+run_name: C021_20261204T204748Z__modelo_A_regressao_logistica
+run_uuid: 6fbb1524fced4eebb4f4da119207986e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796417299400
+status: 3
+tags: []
+user_id: runner
